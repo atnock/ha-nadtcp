@@ -1,5 +1,5 @@
 {
   "name": "NAD C338 integration",
-  "content_in_root": true,
-  "homeassistant": "2024.10.0"
+  "homeassistant": "2024.10.0",
+  "render_readme": true
 }
