@@ -1,9 +1,12 @@
 {
   "domain": "nadtcp2",
   "name": "NAD C338 integration",
-  "documentation": "https://github.com/atnock/ha-nadtcp",
-  "version": "0.3.0",
-  "requirements": ["nadtcp @ git+https://github.com/atnock/nadtcp.git@master#nadtcp==0.3.0"],
+  "codeowners": ["@mindigmarton", "@atnock"],
   "dependencies": [],
-  "codeowners": ["@mindigmarton", "@atnock"]
+  "documentation": "https://github.com/atnock/ha-nadtcp",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "loggers": ["nadtcp"],
+  "requirements": ["nadtcp @ git+https://github.com/atnock/nadtcp.git@master"],
+  "version": "0.4.0"
 }
